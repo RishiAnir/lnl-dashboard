@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:47:15+00:00",
+ "updated": "2026-11-28T21:55:13+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -412,8 +412,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-28T21:54:32Z",
+   "updated": "2026-11-28T21:54:35Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46193953986",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Write next script",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-28T21:54:28Z",
+   "updated": "2026-11-28T21:54:31Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46193948293",
+   "event": "schedule",
+   "title": "Write next script"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-28T21:46:33Z",
-   "updated": "2026-11-28T21:46:36Z",
+   "updated": "2026-11-28T21:47:21Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46193290558",
    "event": "schedule",
    "title": "dashboard"
@@ -663,28 +685,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46103937325",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-28T03:39:57Z",
-   "updated": "2026-11-28T03:40:03Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46103933751",
-   "event": "push",
-   "title": "Bulkway part 4: l26 reworded ('Ray nods' read as one word); voice che…"
-  },
-  {
-   "target": null,
-   "name": "Voice every part missing a voice",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-28T03:39:57Z",
-   "updated": "2026-11-28T03:40:07Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46103933722",
-   "event": "push",
-   "title": "Voice every part missing a voice"
   }
  ],
  "render": {
