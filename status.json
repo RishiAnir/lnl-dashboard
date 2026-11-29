@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:11:54+00:00",
+ "updated": "2026-11-29T21:16:14+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -610,8 +610,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T21:14:58Z",
+   "updated": "2026-11-29T21:15:01Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46311071670",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Post next part",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T21:14:54Z",
+   "updated": "2026-11-29T21:14:58Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46311066215",
+   "event": "schedule",
+   "title": "Post next part"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T21:10:46Z",
-   "updated": "2026-11-29T21:10:51Z",
+   "updated": "2026-11-29T21:12:00Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46310665857",
    "event": "workflow_run",
    "title": "dashboard"
@@ -857,28 +879,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46226365005",
    "event": "push",
    "title": "Pine Ridge Lookout part 2 rendered (tighter pacing, quieter music aft…"
-  },
-  {
-   "target": null,
-   "name": "Post next part",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:47:59Z",
-   "updated": "2026-11-29T04:49:14Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46226364473",
-   "event": "workflow_dispatch",
-   "title": "Post next part"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:35:03Z",
-   "updated": "2026-11-29T04:44:16Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46225444751",
-   "event": "workflow_dispatch",
-   "title": "gen images"
   }
  ],
  "render": {
