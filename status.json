@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:52:16+00:00",
+ "updated": "2026-11-29T21:57:18+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -503,6 +503,9 @@
      "written": true,
      "rendered": true,
      "voiced": true,
+     "posted": "2026-11-29T21:51:09+00:00",
+     "video": "https://res.cloudinary.com/rbigcy03/video/upload/v1795989067/lnl-stories/lookout__part3.mp4",
+     "post_note": null,
      "preview": "https://res.cloudinary.com/rbigcy03/video/upload/v1795989061/lnl-stories/previews/lookout__part3.mp4"
     }
    ],
@@ -615,8 +618,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T21:56:37Z",
+   "updated": "2026-11-29T21:56:41Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314942335",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Write next script",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T21:56:31Z",
+   "updated": "2026-11-29T21:56:36Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314933809",
+   "event": "schedule",
+   "title": "Write next script"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T21:51:17Z",
-   "updated": "2026-11-29T21:51:21Z",
+   "updated": "2026-11-29T21:52:23Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314455537",
    "event": "workflow_run",
    "title": "dashboard"
@@ -860,28 +885,6 @@
    "started": "2026-11-29T18:50:14Z",
    "updated": "2026-11-29T18:53:20Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297468939",
-   "event": "workflow_dispatch",
-   "title": "Cast sheets gntest"
-  },
-  {
-   "target": null,
-   "name": "probe vision models",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T18:47:34Z",
-   "updated": "2026-11-29T18:49:53Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297224922",
-   "event": "workflow_dispatch",
-   "title": "probe vision models"
-  },
-  {
-   "target": null,
-   "name": "Cast sheets gntest",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-29T18:16:03Z",
-   "updated": "2026-11-29T18:47:44Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46294248617",
    "event": "workflow_dispatch",
    "title": "Cast sheets gntest"
   }
