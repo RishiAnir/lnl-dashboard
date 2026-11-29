@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:14:20+00:00",
+ "updated": "2026-11-29T23:41:34+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -638,7 +638,7 @@
      ],
      "written": true,
      "rendered": false,
-     "voiced": false
+     "voiced": true
     }
    ],
    "paused": false
@@ -675,11 +675,33 @@
  "runs": [
   {
    "target": null,
+   "name": "render",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T23:40:49Z",
+   "updated": "2026-11-29T23:40:53Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46324615590",
+   "event": "workflow_run",
+   "title": "render"
+  },
+  {
+   "target": null,
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T23:40:49Z",
+   "updated": "2026-11-29T23:40:52Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46324615460",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T23:13:20Z",
-   "updated": "2026-11-29T23:13:28Z",
+   "updated": "2026-11-29T23:14:27Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322118614",
    "event": "workflow_run",
    "title": "dashboard"
@@ -687,10 +709,10 @@
   {
    "target": null,
    "name": "Voice every part missing a voice",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T23:13:15Z",
-   "updated": "2026-11-29T23:13:19Z",
+   "updated": "2026-11-29T23:40:45Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322109943",
    "event": "push",
    "title": "Voice every part missing a voice"
@@ -925,28 +947,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302450879",
    "event": "push",
    "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-29T19:43:06Z",
-   "updated": "2026-11-29T19:44:19Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302450867",
-   "event": "push",
-   "title": "Overdue part 2 (The Stacks) and Lookout part 3 (finale) briefs with s…"
-  },
-  {
-   "target": null,
-   "name": "Cast sheets gntest",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T19:15:15Z",
-   "updated": "2026-11-29T19:21:47Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46299843194",
-   "event": "workflow_dispatch",
-   "title": "Cast sheets gntest"
   }
  ],
  "render": {
