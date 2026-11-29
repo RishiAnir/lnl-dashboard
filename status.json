@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:50:59+00:00",
+ "updated": "2026-11-29T21:52:16+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -615,8 +615,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T21:51:17Z",
+   "updated": "2026-11-29T21:51:21Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314455537",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T21:50:11Z",
-   "updated": "2026-11-29T21:50:18Z",
+   "updated": "2026-11-29T21:51:14Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314352641",
    "event": "workflow_run",
    "title": "dashboard"
@@ -624,10 +635,10 @@
   {
    "target": null,
    "name": "Post next part",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "failure",
    "started": "2026-11-29T21:50:10Z",
-   "updated": "2026-11-29T21:50:15Z",
+   "updated": "2026-11-29T21:51:15Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314349664",
    "event": "workflow_dispatch",
    "title": "Post next part"
@@ -871,17 +882,6 @@
    "started": "2026-11-29T18:16:03Z",
    "updated": "2026-11-29T18:47:44Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46294248617",
-   "event": "workflow_dispatch",
-   "title": "Cast sheets gntest"
-  },
-  {
-   "target": null,
-   "name": "Cast sheets gntest",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T18:10:44Z",
-   "updated": "2026-11-29T18:15:41Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46293730345",
    "event": "workflow_dispatch",
    "title": "Cast sheets gntest"
   }
