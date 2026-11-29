@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:16:14+00:00",
+ "updated": "2026-11-29T21:17:52+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -502,7 +502,7 @@
      ],
      "written": true,
      "rendered": false,
-     "voiced": false
+     "voiced": true
     }
    ],
    "paused": false
@@ -591,7 +591,7 @@
      ],
      "written": true,
      "rendered": false,
-     "voiced": false
+     "voiced": true
     },
     {
      "series": "overdue",
@@ -610,8 +610,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T21:16:21Z",
+   "updated": "2026-11-29T21:16:26Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46311207781",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T21:14:58Z",
-   "updated": "2026-11-29T21:15:01Z",
+   "updated": "2026-11-29T21:16:19Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46311071670",
    "event": "workflow_run",
    "title": "dashboard"
@@ -619,10 +630,10 @@
   {
    "target": null,
    "name": "Post next part",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T21:14:54Z",
-   "updated": "2026-11-29T21:14:58Z",
+   "updated": "2026-11-29T21:16:19Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46311066215",
    "event": "schedule",
    "title": "Post next part"
@@ -868,17 +879,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46226367508",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-29T04:47:59Z",
-   "updated": "2026-11-29T04:48:02Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46226365005",
-   "event": "push",
-   "title": "Pine Ridge Lookout part 2 rendered (tighter pacing, quieter music aft…"
   }
  ],
  "render": {
