@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:44:45+00:00",
+ "updated": "2026-11-29T21:11:54+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -607,11 +607,44 @@
  "runs": [
   {
    "target": null,
-   "name": "Cast sheets gntest",
-   "status": "pending",
+   "name": "dashboard",
+   "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T21:10:46Z",
+   "updated": "2026-11-29T21:10:51Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46310665857",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "render",
+   "status": "completed",
+   "conclusion": "skipped",
+   "started": "2026-11-29T21:10:46Z",
+   "updated": "2026-11-29T21:10:53Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46310665846",
+   "event": "workflow_run",
+   "title": "render"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T19:48:49Z",
+   "updated": "2026-11-29T19:52:37Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302973300",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T19:43:47Z",
-   "updated": "2026-11-29T19:43:49Z",
+   "updated": "2026-11-29T19:46:16Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302510320",
    "event": "workflow_dispatch",
    "title": "Cast sheets gntest"
@@ -619,10 +652,10 @@
   {
    "target": null,
    "name": "gen images",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T19:43:16Z",
-   "updated": "2026-11-29T19:43:21Z",
+   "updated": "2026-11-29T19:44:51Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302465156",
    "event": "workflow_dispatch",
    "title": "gen images"
@@ -630,10 +663,10 @@
   {
    "target": null,
    "name": "dashboard",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T19:43:11Z",
-   "updated": "2026-11-29T19:44:22Z",
+   "updated": "2026-11-29T19:44:49Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302457162",
    "event": "workflow_run",
    "title": "dashboard"
@@ -641,10 +674,10 @@
   {
    "target": null,
    "name": "Voice every part missing a voice",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "failure",
    "started": "2026-11-29T19:43:06Z",
-   "updated": "2026-11-29T19:43:11Z",
+   "updated": "2026-11-29T21:10:43Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302450879",
    "event": "push",
    "title": "Voice every part missing a voice"
@@ -846,39 +879,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46225444751",
    "event": "workflow_dispatch",
    "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:32:33Z",
-   "updated": "2026-11-29T04:34:38Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46225259244",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:32:23Z",
-   "updated": "2026-11-29T04:33:30Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46225245904",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:25:45Z",
-   "updated": "2026-11-29T04:26:57Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46224751853",
-   "event": "workflow_run",
-   "title": "dashboard"
   }
  ],
  "render": {
