@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:06:33+00:00",
+ "updated": "2026-11-29T03:16:44+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -417,8 +417,9 @@
       "And from the other side of the trapdoor, the calm voice says, \"Thanks for answering.\""
      ],
      "written": true,
-     "rendered": false,
-     "voiced": true
+     "rendered": true,
+     "voiced": true,
+     "preview": "https://res.cloudinary.com/rbigcy03/video/upload/v1795922205/lnl-stories/previews/lookout__part1.mp4"
     },
     {
      "series": "lookout",
@@ -509,8 +510,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T03:15:39Z",
+   "updated": "2026-11-29T03:15:42Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219541896",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Post next part",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T03:15:35Z",
+   "updated": "2026-11-29T03:15:39Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219536640",
+   "event": "workflow_dispatch",
+   "title": "Post next part"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T03:05:40Z",
-   "updated": "2026-11-29T03:05:44Z",
+   "updated": "2026-11-29T03:06:40Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46218778881",
    "event": "schedule",
    "title": "dashboard"
@@ -756,28 +779,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46193948293",
    "event": "schedule",
    "title": "Write next script"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-28T21:46:33Z",
-   "updated": "2026-11-28T21:47:21Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46193290558",
-   "event": "schedule",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-28T20:52:34Z",
-   "updated": "2026-11-28T20:53:20Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46188659593",
-   "event": "workflow_run",
-   "title": "dashboard"
   }
  ],
  "render": {
