@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:24:24+00:00",
+ "updated": "2026-11-29T04:07:16+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -427,7 +427,37 @@
     {
      "series": "lookout",
      "part": 2,
-     "written": false,
+     "title": "The Trapdoor",
+     "summary": "You block the trapdoor with the footlocker. Hank says his radio was off; he never told you not to answer. The flashlight on the ridge belongs to Elias, the last lookout, who ran: the thing can't open the door, it needs you to. The voice under the floor imitates Hank; the real Hank is home in town. Elias: don't open it until sunrise, nine hours away. The footsteps go back down the stairs. Then three knocks on the window, sixty feet up.",
+     "end_card": {
+      "title": "FINAL PART",
+      "hook": "Can you make it to sunrise?"
+     },
+     "script": [
+      "The knocking stops. The trapdoor is the only way into the cabin, and it doesn't have a lock.",
+      "You drag the old footlocker over the trapdoor and sit on top of it. Your hands won't stop shaking.",
+      "The radio clicks. \"Pine Ridge, this is Hank. You still there, kid?\"",
+      "\"Something's under the trapdoor,\" you whisper. \"You told me not to answer him. Who is he?\"",
+      "Static. Then Hank says, \"Kid, my radio's been off for twenty minutes. I never told you that.\"",
+      "You stare at the radio. If Hank didn't warn you, then who did?",
+      "Across the valley, the flashlight on the east ridge flashes three times.",
+      "A new voice crackles in, low and out of breath. \"That was me. My name's Elias. I was the lookout before you.\"",
+      "\"Hank said you quit,\" you say. Elias laughs without any humor in it. \"I ran. There's a difference.\"",
+      "\"Listen to me,\" Elias says. \"It can't open that door by itself. It needs you to open it. That's why it talks.\"",
+      "Right under your feet, the calm voice speaks again. \"Elias is lying to you.\"",
+      "\"He left you up here alone,\" it says. \"I'm the one keeping you company.\"",
+      "Then the voice changes. It sounds exactly like Hank. \"Kid, it's me. I drove up. Open the hatch, it's freezing out here.\"",
+      "You grab the radio. \"Hank, where are you right now?\"",
+      "Hank answers over the radio, half asleep. \"Home. In town. Why?\"",
+      "Under the floor, the Hank voice keeps going. \"Come on, kid. Open up.\"",
+      "\"Don't,\" Elias says. \"Whatever it sounds like, don't open it until the sun comes up.\"",
+      "You check your phone. It's nine forty, and sunrise is nine hours away.",
+      "The voice goes quiet. Slow footsteps creak back down the tower stairs, all the way to the ground.",
+      "You let out the breath you were holding. Maybe it gave up.",
+      "Then something taps on the glass behind you.",
+      "Three slow knocks on the window, sixty feet above the ground."
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     },
@@ -513,8 +543,52 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T04:05:58Z",
+   "updated": "2026-11-29T04:06:03Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223285173",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "started": "2026-11-29T04:05:55Z",
+   "updated": "2026-11-29T04:05:59Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223281512",
+   "event": "push",
+   "title": "Lookout part 2 brief + plan; music settles about 6 dB lower after the…"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T04:05:55Z",
+   "updated": "2026-11-29T04:05:59Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223281474",
+   "event": "push",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "gen images",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T04:04:33Z",
+   "updated": "2026-11-29T04:06:04Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223171869",
+   "event": "workflow_dispatch",
+   "title": "gen images"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T03:23:02Z",
-   "updated": "2026-11-29T03:23:06Z",
+   "updated": "2026-11-29T03:24:31Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46220105940",
    "event": "workflow_run",
    "title": "dashboard"
@@ -738,50 +812,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46212016261",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-29T01:37:11Z",
-   "updated": "2026-11-29T01:37:20Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46212010372",
-   "event": "push",
-   "title": "Story engine (plan-driven film, cast from specs, painted backgrounds,…"
-  },
-  {
-   "target": null,
-   "name": "Voice every part missing a voice",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T01:37:11Z",
-   "updated": "2026-11-29T02:29:52Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46212010371",
-   "event": "push",
-   "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T01:37:01Z",
-   "updated": "2026-11-29T01:38:30Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46211995662",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T01:33:38Z",
-   "updated": "2026-11-29T01:34:30Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46211743612",
-   "event": "workflow_dispatch",
-   "title": "gen images"
   }
  ],
  "render": {
