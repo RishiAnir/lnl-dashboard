@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:31:06+00:00",
+ "updated": "2026-11-29T19:44:45+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -468,7 +468,39 @@
     {
      "series": "lookout",
      "part": 3,
-     "written": false,
+     "title": "Lights Out",
+     "summary": "The thing smiles at you from your own reflection. Elias tells you to stay quiet; it wants you to open something. The lantern dies at two; when you relight it, your own grinning face is pressed to the glass. A truck arrives and Hank's voice begs you to open the trapdoor, but Elias notices the truck has two headlights; Hank's has one. At sunrise the thing flees. The real Hank arrives with Elias, alive. You didn't answer it. That night you write your last log entry: Don't answer him.",
+     "end_card": {
+      "title": "THE END",
+      "hook": "The Pine Ridge Lookout",
+      "sub": "Thanks for listening."
+     },
+     "script": [
+      "You spin around. There's nothing at the window except your own reflection and the lantern behind you.",
+      "Then your reflection smiles. You aren't smiling.",
+      "You stumble back into the desk and grab the radio. \"Elias! It's at the window!\"",
+      "\"Don't look at it,\" Elias says. \"It wants you to open something. A window, a door, your mouth. Stay quiet.\"",
+      "The lantern sputters. The fuel is almost gone, you have one spare bottle, and sunrise is nine hours away.",
+      "You turn the flame down as low as it goes until the cabin shrinks to a small orange circle.",
+      "The tapping moves along the glass from window to window, all the way around the cabin, slow and patient.",
+      "At midnight it starts talking, and the voice is yours. \"It's cold out here. Let me in.\"",
+      "You press your hands over your ears and count the knots in the floorboards. You don't answer.",
+      "At two in the morning the lantern dies, and your hands find the spare bottle in the dark.",
+      "You pour it in by feel and strike a match. When the flame catches, the window in front of you is full of a face.",
+      "It's your face, pressed flat against the glass, eyes wide open, grinning.",
+      "You don't scream. You stare at the floor until your eyes burn.",
+      "Headlights sweep up the fire road. A truck stops at the bottom of the tower, and a door slams.",
+      "\"Kid! It's Hank!\" a voice yells from the stairs. \"I came to get you! Open the trapdoor!\"",
+      "You grab the radio. \"Hank, where are you?\" Nobody answers.",
+      "Then Elias whispers over the radio. \"Don't open it. Hank's truck has one dead headlight. That truck has two.\"",
+      "The voice on the stairs calls your name over and over until the sky turns gray.",
+      "With the first line of sunlight, it stops. Footsteps pound down the stairs, and something crashes into the trees.",
+      "At six thirty, a truck with one headlight pulls up. Hank climbs the stairs with a thin, bearded man behind him.",
+      "You open the trapdoor. Hank hugs you so hard your ribs hurt, and the bearded man nods at you. \"I'm Elias. You didn't answer it. You're the first.\"",
+      "That night you open the logbook to write your last entry, and you only need one line.",
+      "\"Don't answer him.\""
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     }
@@ -526,7 +558,38 @@
     {
      "series": "overdue",
      "part": 2,
-     "written": false,
+     "title": "The Stacks",
+     "summary": "Julian, the closer from 1999, steps out of the stacks. A shelf holds books with the names of every overdue borrower, and a blank one with yours. Julian points at Mara: she keeps the ledger of forty years of closers, all crossed out except your name. The iron gate shuts with Julian behind it: she feeds it. Mara uncaps a red pen and smiles: everyone returns something.",
+     "end_card": {
+      "title": "FINAL PART",
+      "hook": "What do you have to return?"
+     },
+     "script": [
+      "The voice came from aisle nine. Mara grabs your wrist. \"Don't go back there.\"",
+      "\"Who is that?\" you whisper. Mara doesn't answer. She's staring into the dark between the shelves.",
+      "A flashlight clicks on deep in the stacks. A man steps into its beam, wearing the dark wool coat from Table Fourteen.",
+      "\"I'm Julian,\" he says. \"I closed this library in nineteen ninety-nine. My card was the third book.\"",
+      "You remember that card. Due November twenty-eighth, nineteen ninety-nine. J. Avery.",
+      "\"That was twenty-seven years ago,\" you say. Julian nods. \"And I never left.\"",
+      "Mara's keys jingle. \"He isn't real,\" she says. \"Come back to the desk. Now.\"",
+      "Julian ignores her and points his flashlight at the shelf at the end of the aisle. \"Look at the spines.\"",
+      "Every book on that shelf has a name on the spine instead of a title, written by hand. There are dozens of them.",
+      "You find A. Moreau, L. Greer, and J. Avery. The names from the overdue cards.",
+      "At the very end of the row is a brand new book with blank pages. Your name is on the spine.",
+      "\"Everyone who's overdue ends up on this shelf,\" Julian says. \"The library keeps what it's owed.\"",
+      "You back away from the shelf. \"Then why are you still walking around?\"",
+      "\"Because somebody keeps the ledger,\" Julian says, and he turns his light toward the front desk. Toward Mara.",
+      "Mara is bent over a thick leather ledger, writing. She doesn't look up.",
+      "You walk back to the desk and read over her shoulder. Forty years of names, every one crossed out in red.",
+      "The last line is your name, and it isn't crossed out yet.",
+      "\"Mara,\" you say. \"What is this?\" She closes the ledger. \"The rules,\" she says.",
+      "Behind you, metal grinds. The iron gate to the stacks is sliding shut.",
+      "Julian runs for it, but the gate slams between you. He grips the bars. \"She feeds it! Don't let her finish your line!\"",
+      "Mara uncaps a red pen. Her hands aren't shaking anymore.",
+      "The clock above the desk ticks to nine thirty, and Mara smiles at you for the first time tonight.",
+      "\"Everyone returns something,\" she says."
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     },
@@ -544,11 +607,176 @@
  "runs": [
   {
    "target": null,
+   "name": "Cast sheets gntest",
+   "status": "pending",
+   "conclusion": null,
+   "started": "2026-11-29T19:43:47Z",
+   "updated": "2026-11-29T19:43:49Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302510320",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "gen images",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T19:43:16Z",
+   "updated": "2026-11-29T19:43:21Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302465156",
+   "event": "workflow_dispatch",
+   "title": "gen images"
+  },
+  {
+   "target": null,
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T19:43:11Z",
+   "updated": "2026-11-29T19:44:22Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302457162",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T19:43:06Z",
+   "updated": "2026-11-29T19:43:11Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302450879",
+   "event": "push",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "started": "2026-11-29T19:43:06Z",
+   "updated": "2026-11-29T19:44:19Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46302450867",
+   "event": "push",
+   "title": "Overdue part 2 (The Stacks) and Lookout part 3 (finale) briefs with s…"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T19:15:15Z",
+   "updated": "2026-11-29T19:21:47Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46299843194",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T19:00:44Z",
+   "updated": "2026-11-29T19:04:27Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46298425381",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "gen images",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T18:57:26Z",
+   "updated": "2026-11-29T18:59:46Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46298121289",
+   "event": "workflow_dispatch",
+   "title": "gen images"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T18:54:00Z",
+   "updated": "2026-11-29T18:57:18Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297813984",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T18:50:14Z",
+   "updated": "2026-11-29T18:53:20Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297468939",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "probe vision models",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T18:47:34Z",
+   "updated": "2026-11-29T18:49:53Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297224922",
+   "event": "workflow_dispatch",
+   "title": "probe vision models"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "started": "2026-11-29T18:16:03Z",
+   "updated": "2026-11-29T18:47:44Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46294248617",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T18:10:44Z",
+   "updated": "2026-11-29T18:15:41Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46293730345",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T18:02:13Z",
+   "updated": "2026-11-29T18:10:11Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46292913628",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "Cast sheets gntest",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T17:52:59Z",
+   "updated": "2026-11-29T18:01:28Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46292065792",
+   "event": "workflow_dispatch",
+   "title": "Cast sheets gntest"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T13:29:38Z",
-   "updated": "2026-11-29T13:29:43Z",
+   "updated": "2026-11-29T13:31:13Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46267730728",
    "event": "schedule",
    "title": "dashboard"
@@ -651,171 +879,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46224751853",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "skipped",
-   "started": "2026-11-29T04:25:45Z",
-   "updated": "2026-11-29T04:25:52Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46224751836",
-   "event": "workflow_run",
-   "title": "render"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:20:14Z",
-   "updated": "2026-11-29T04:22:21Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46224349291",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:18:15Z",
-   "updated": "2026-11-29T04:19:57Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46224205365",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:07:42Z",
-   "updated": "2026-11-29T04:08:54Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223413710",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:05:58Z",
-   "updated": "2026-11-29T04:07:22Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223285173",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-29T04:05:55Z",
-   "updated": "2026-11-29T04:05:59Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223281512",
-   "event": "push",
-   "title": "Lookout part 2 brief + plan; music settles about 6 dB lower after the…"
-  },
-  {
-   "target": null,
-   "name": "Voice every part missing a voice",
-   "status": "completed",
-   "conclusion": "failure",
-   "started": "2026-11-29T04:05:55Z",
-   "updated": "2026-11-29T04:25:41Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223281474",
-   "event": "push",
-   "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T04:04:33Z",
-   "updated": "2026-11-29T04:06:04Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46223171869",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T03:23:02Z",
-   "updated": "2026-11-29T03:24:31Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46220105940",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "skipped",
-   "started": "2026-11-29T03:23:02Z",
-   "updated": "2026-11-29T03:23:03Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46220105911",
-   "event": "workflow_run",
-   "title": "render"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T03:16:53Z",
-   "updated": "2026-11-29T03:18:06Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219634421",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-29T03:15:39Z",
-   "updated": "2026-11-29T03:16:55Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219541896",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Post next part",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T03:15:35Z",
-   "updated": "2026-11-29T03:16:50Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219536640",
-   "event": "workflow_dispatch",
-   "title": "Post next part"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T03:05:40Z",
-   "updated": "2026-11-29T03:06:40Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46218778881",
-   "event": "schedule",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T03:02:26Z",
-   "updated": "2026-11-29T03:03:34Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46218522296",
-   "event": "workflow_dispatch",
-   "title": "gen images"
   }
  ],
  "render": {
