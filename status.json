@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:27:46+00:00",
+ "updated": "2026-11-29T23:14:20+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -604,7 +604,39 @@
     {
      "series": "overdue",
      "part": 3,
-     "written": false,
+     "title": "Return",
+     "summary": "Julian tells you the library only takes what's overdue. You find the picture book in your tote, your first borrowed book, card in crayon, eighteen years late. Mara fights you for it; you shove it through the slot. The name books drop their cards, the slot swallows Mara's ledger and Mara with it. Dawn: doors unlock, Julian's coat on Table Fourteen with a thank-you card. As you leave, the slot clanks: a new blank card, due tonight.",
+     "end_card": {
+      "title": "THE END",
+      "hook": "Overdue at the Meridian",
+      "sub": "Thanks for listening."
+     },
+     "script": [
+      "Mara presses the pen to the page. The red ink touches the first letter of your name.",
+      "Your chest goes tight, like someone just pulled a thread inside you.",
+      "Julian rattles the gate. \"It only takes what's overdue! What did you never bring back?\"",
+      "\"Nothing,\" you say. Then you feel the weight of the tote bag on your shoulder.",
+      "Inside is a worn picture book you've carried for years. The first book you ever borrowed here.",
+      "You flip to the back cover. The checkout card is still in its pocket, your name in crayon.",
+      "\"Eighteen years overdue,\" Julian says. \"Return it. Now.\"",
+      "Mara looks up from the ledger. \"Don't,\" she says. Her pen keeps moving.",
+      "You run for the return slot. Mara comes around the desk faster than anyone her age should move.",
+      "She catches your sleeve. Her grip is ice cold. \"Every name is mine,\" she hisses.",
+      "You tear your arm free and shove the book through the brass slot.",
+      "It clanks into the bin, and the whole building goes silent.",
+      "Then, from the stacks, a sound like pages turning. Hundreds of them at once.",
+      "Checkout cards are sliding out of the name books and drifting to the floor like snow.",
+      "Mara screams. The ledger rips out of her hands and slams against the return slot.",
+      "The slot pulls it in, page by page, until it's gone.",
+      "When you turn around, Mara is gone too. Her keys are lying on the floor.",
+      "The red lights flicker off, the lamps come back on, and the stacks gate creaks open. Julian isn't there.",
+      "You wake up at the desk at dawn. Plows scrape the street, and the front doors click unlocked.",
+      "Julian's coat is folded on Table Fourteen. On top is a checkout card with two words on it. Thank you.",
+      "You grab your bag and head for the doors.",
+      "Behind you, the return slot clanks.",
+      "A new card lies in the bin. The name line is blank. Due tonight."
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     }
@@ -646,8 +678,41 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T23:13:20Z",
+   "updated": "2026-11-29T23:13:28Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322118614",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T23:13:15Z",
+   "updated": "2026-11-29T23:13:19Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322109943",
+   "event": "push",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "started": "2026-11-29T23:13:15Z",
+   "updated": "2026-11-29T23:13:24Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322109844",
+   "event": "push",
+   "title": "Overdue part 3 (final): Return"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T22:26:52Z",
-   "updated": "2026-11-29T22:26:55Z",
+   "updated": "2026-11-29T22:27:52Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46317827638",
    "event": "workflow_run",
    "title": "dashboard"
@@ -880,39 +945,6 @@
    "started": "2026-11-29T19:15:15Z",
    "updated": "2026-11-29T19:21:47Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46299843194",
-   "event": "workflow_dispatch",
-   "title": "Cast sheets gntest"
-  },
-  {
-   "target": null,
-   "name": "Cast sheets gntest",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T19:00:44Z",
-   "updated": "2026-11-29T19:04:27Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46298425381",
-   "event": "workflow_dispatch",
-   "title": "Cast sheets gntest"
-  },
-  {
-   "target": null,
-   "name": "gen images",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T18:57:26Z",
-   "updated": "2026-11-29T18:59:46Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46298121289",
-   "event": "workflow_dispatch",
-   "title": "gen images"
-  },
-  {
-   "target": null,
-   "name": "Cast sheets gntest",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T18:54:00Z",
-   "updated": "2026-11-29T18:57:18Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297813984",
    "event": "workflow_dispatch",
    "title": "Cast sheets gntest"
   }
