@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:16:56+00:00",
+ "updated": "2026-11-29T01:37:49+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -379,12 +379,44 @@
   },
   {
    "slug": "lookout",
-   "title": "Lightning at Pine Ridge",
+   "title": "The Pine Ridge Lookout",
    "parts": [
     {
      "series": "lookout",
      "part": 1,
-     "written": false,
+     "title": "First Night",
+     "summary": "First night alone in the Pine Ridge lookout. Hank checks in by radio. The last lookout's logbook ends with 'Don't answer him' every night for two weeks. A light blinks on the east ridge, and a calm voice on the radio describes your green jacket and the radio in your left hand. You answer it. The light goes out, the stairs creak, Hank says don't answer him. Three knocks under the trapdoor: 'Thanks for answering.'",
+     "end_card": {
+      "title": "PART 2",
+      "hook": "What's under the trapdoor?"
+     },
+     "script": [
+      "The sun drops behind the ridge at seven forty. It's your first night alone in the Pine Ridge fire tower.",
+      "Sixty feet up, glass on every side, and nothing but forest for thirty miles.",
+      "The radio crackles. \"Pine Ridge, this is Hank at dispatch. You settling in, kid?\"",
+      "You press the button. \"All quiet up here.\" \"Good,\" Hank says. \"Log anything that moves.\"",
+      "You light the lantern and open the logbook. The page before yours belongs to the last lookout.",
+      "His final entry is three words, pressed so hard they tore the paper. \"Don't answer him.\"",
+      "You flip back. The same line, every night, for two weeks. Then nothing.",
+      "\"Hank,\" you radio. \"What happened to the guy before me?\" Static. Then, \"He quit. Why?\"",
+      "Before you can answer, a light blinks on the ridge across the valley. On, off. On, off.",
+      "\"Dispatch, there's a light on the east ridge,\" you say. \"Somebody's out there.\"",
+      "Hank doesn't answer. The radio hisses. Then a different voice comes through. Calm. Close.",
+      "\"Pine Ridge. You're wearing a green jacket.\"",
+      "You look down. You're wearing a green jacket.",
+      "\"Who is this?\" you say. \"This channel is for dispatch only.\"",
+      "\"You just put down the logbook,\" the voice says. \"Now you're holding the radio in your left hand.\"",
+      "You drop the radio on the desk. Through the glass there's nothing but black trees.",
+      "The light on the ridge goes out.",
+      "Then the stairs under the tower start to creak. One step. Then another.",
+      "You grab the radio. \"Hank! Someone's climbing the tower!\"",
+      "Static. Then Hank's voice, finally. \"Kid, listen to me. Whatever you do, don't answer him.\"",
+      "\"I already did,\" you whisper.",
+      "The creaking stops right under the trapdoor in the floor.",
+      "Something knocks. Three slow knocks.",
+      "And from the other side of the trapdoor, the calm voice says, \"Thanks for answering.\""
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     },
@@ -412,7 +444,40 @@
     {
      "series": "overdue",
      "part": 1,
-     "written": false,
+     "title": "Closing Time",
+     "summary": "Closing the Meridian during an ice storm, the return slot drops three books due in 1971, 1984 and 1999 with no footprints outside. The power cuts and the doors lock. A brand-new book drops in with your name on the card, due today at 9:15. Mara won't explain. The regular's coat vanishes from Table Fourteen and at 9:15 a voice in the stacks says: You're late.",
+     "end_card": {
+      "title": "PART 2",
+      "hook": "Who's waiting in the stacks?"
+     },
+     "script": [
+      "It's eight fifty-eight. The Meridian Library closes in two minutes, and the ice storm has turned every window white.",
+      "The head librarian jingles her keys at you. \"I'm Mara, by the way. Last sweep, then we lock up.\"",
+      "You walk the reading room. Every table is empty except Table Fourteen. A dark wool coat hangs on the chair. Nobody's wearing it.",
+      "\"Whose coat is that?\" you ask. Mara doesn't look up. \"The regular. He always leaves at close.\"",
+      "Then the book return slot by the front doors clanks.",
+      "A book slides down the chute and lands in the bin. Then another. Then a third.",
+      "You walk over and look out through the glass. The sidewalk is empty. No footprints in the ice.",
+      "\"Someone's out there,\" you say. \"They just dropped three books.\" Mara frowns. \"In this weather?\"",
+      "You pick up the top book. The checkout card is still in the pocket. It was due in nineteen seventy-one.",
+      "The second one was due in nineteen eighty-four. The third, nineteen ninety-nine.",
+      "\"Old donations,\" Mara says. But her keys have stopped jingling.",
+      "The lights flicker. Then the power cuts out, and red emergency strips glow along the floor.",
+      "The front door lock beeps three times. You push the glass. It doesn't budge.",
+      "\"The ice froze the lock,\" Mara says. \"We're stuck until the power comes back.\"",
+      "The slot clanks again.",
+      "One more book drops into the bin. This one is brand new. The spine isn't even cracked.",
+      "You open the cover. The checkout card has one name on it. Yours.",
+      "Under your name, a due date stamped in red. Today. Nine fifteen.",
+      "You check your phone. It's nine fourteen.",
+      "\"Mara,\" you say. \"What happens when a book is overdue?\" She takes the card. Her hands are shaking.",
+      "\"Nothing,\" she says. \"Nothing happens. Put it on the cart.\"",
+      "Then a chair scrapes in the reading room.",
+      "You turn around. Table Fourteen. The wool coat is gone.",
+      "Your phone lights up. Nine fifteen.",
+      "And from somewhere deep in the dark stacks, a man's voice says, \"You're late.\""
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     },
@@ -440,8 +505,63 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T01:37:16Z",
+   "updated": "2026-11-29T01:37:23Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46212016261",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "started": "2026-11-29T01:37:11Z",
+   "updated": "2026-11-29T01:37:20Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46212010372",
+   "event": "push",
+   "title": "Story engine (plan-driven film, cast from specs, painted backgrounds,…"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T01:37:11Z",
+   "updated": "2026-11-29T01:37:15Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46212010371",
+   "event": "push",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "gen images",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-29T01:37:01Z",
+   "updated": "2026-11-29T01:37:05Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46211995662",
+   "event": "workflow_dispatch",
+   "title": "gen images"
+  },
+  {
+   "target": null,
+   "name": "gen images",
+   "status": "completed",
+   "conclusion": "success",
+   "started": "2026-11-29T01:33:38Z",
+   "updated": "2026-11-29T01:34:30Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46211743612",
+   "event": "workflow_dispatch",
+   "title": "gen images"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-28T22:16:16Z",
-   "updated": "2026-11-28T22:16:20Z",
+   "updated": "2026-11-28T22:17:01Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46195801466",
    "event": "workflow_run",
    "title": "dashboard"
@@ -654,65 +774,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46110026766",
    "event": "push",
    "title": "Bulkway part 4: events"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-28T04:59:22Z",
-   "updated": "2026-11-28T04:59:34Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46110016372",
-   "event": "push",
-   "title": "Bulkway part 4: the crack under the bay door drawn close, his hi-vis …"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-28T03:45:33Z",
-   "updated": "2026-11-28T03:46:17Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46104369704",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-28T03:40:13Z",
-   "updated": "2026-11-28T03:40:51Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46103954989",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-28T03:40:12Z",
-   "updated": "2026-11-28T03:40:14Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46103953430",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": {
-    "series": "bulkway",
-    "part": 4,
-    "story": "Snowed In at Bulkway"
-   },
-   "name": "Voice bulkway part 4",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-28T03:40:10Z",
-   "updated": "2026-11-28T03:45:29Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46103951195",
-   "event": "workflow_dispatch",
-   "title": "Voice bulkway part 4"
   }
  ],
  "render": {
