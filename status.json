@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:16:44+00:00",
+ "updated": "2026-11-29T03:17:56+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -419,6 +419,9 @@
      "written": true,
      "rendered": true,
      "voiced": true,
+     "posted": "2026-11-29T03:16:45+00:00",
+     "video": "https://res.cloudinary.com/rbigcy03/video/upload/v1795922202/lnl-stories/lookout__part1.mp4",
+     "post_note": null,
      "preview": "https://res.cloudinary.com/rbigcy03/video/upload/v1795922205/lnl-stories/previews/lookout__part1.mp4"
     },
     {
@@ -510,8 +513,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T03:16:53Z",
+   "updated": "2026-11-29T03:16:58Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219634421",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "cancelled",
    "started": "2026-11-29T03:15:39Z",
-   "updated": "2026-11-29T03:15:42Z",
+   "updated": "2026-11-29T03:16:55Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219541896",
    "event": "workflow_run",
    "title": "dashboard"
@@ -519,10 +533,10 @@
   {
    "target": null,
    "name": "Post next part",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T03:15:35Z",
-   "updated": "2026-11-29T03:15:39Z",
+   "updated": "2026-11-29T03:16:50Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46219536640",
    "event": "workflow_dispatch",
    "title": "Post next part"
@@ -768,17 +782,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46193953986",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Write next script",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-28T21:54:28Z",
-   "updated": "2026-11-28T22:16:12Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46193948293",
-   "event": "schedule",
-   "title": "Write next script"
   }
  ],
  "render": {
