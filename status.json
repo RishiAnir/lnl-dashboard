@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:57:18+00:00",
+ "updated": "2026-11-29T22:27:46+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -610,6 +610,34 @@
     }
    ],
    "paused": false
+  },
+  {
+   "slug": "valeline",
+   "title": "Last Train to Vale",
+   "parts": [
+    {
+     "series": "valeline",
+     "part": 1,
+     "written": false,
+     "rendered": false,
+     "voiced": false
+    },
+    {
+     "series": "valeline",
+     "part": 2,
+     "written": false,
+     "rendered": false,
+     "voiced": false
+    },
+    {
+     "series": "valeline",
+     "part": 3,
+     "written": false,
+     "rendered": false,
+     "voiced": false
+    }
+   ],
+   "paused": false
   }
  ],
  "runs": [
@@ -618,8 +646,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T22:26:52Z",
+   "updated": "2026-11-29T22:26:55Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46317827638",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T21:56:37Z",
-   "updated": "2026-11-29T21:56:41Z",
+   "updated": "2026-11-29T21:57:24Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314942335",
    "event": "workflow_run",
    "title": "dashboard"
@@ -627,10 +666,10 @@
   {
    "target": null,
    "name": "Write next script",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T21:56:31Z",
-   "updated": "2026-11-29T21:56:36Z",
+   "updated": "2026-11-29T22:26:49Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314933809",
    "event": "schedule",
    "title": "Write next script"
@@ -874,17 +913,6 @@
    "started": "2026-11-29T18:54:00Z",
    "updated": "2026-11-29T18:57:18Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297813984",
-   "event": "workflow_dispatch",
-   "title": "Cast sheets gntest"
-  },
-  {
-   "target": null,
-   "name": "Cast sheets gntest",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T18:50:14Z",
-   "updated": "2026-11-29T18:53:20Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46297468939",
    "event": "workflow_dispatch",
    "title": "Cast sheets gntest"
   }
