@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:04:17+00:00",
+ "updated": "2026-11-29T02:30:46+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -418,7 +418,7 @@
      ],
      "written": true,
      "rendered": false,
-     "voiced": false
+     "voiced": true
     },
     {
      "series": "lookout",
@@ -479,7 +479,7 @@
      ],
      "written": true,
      "rendered": false,
-     "voiced": false
+     "voiced": true
     },
     {
      "series": "overdue",
@@ -505,8 +505,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-29T02:29:55Z",
+   "updated": "2026-11-29T02:29:59Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46216059151",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "render",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "started": "2026-11-29T02:29:55Z",
+   "updated": "2026-11-29T02:30:27Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46216059141",
+   "event": "workflow_run",
+   "title": "render"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T02:03:33Z",
-   "updated": "2026-11-29T02:03:37Z",
+   "updated": "2026-11-29T02:04:22Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46213998936",
    "event": "workflow_run",
    "title": "dashboard"
@@ -514,10 +536,10 @@
   {
    "target": null,
    "name": "Voice every part missing a voice",
-   "status": "pending",
+   "status": "in_progress",
    "conclusion": null,
    "started": "2026-11-29T02:03:28Z",
-   "updated": "2026-11-29T02:03:29Z",
+   "updated": "2026-11-29T02:29:55Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46213992600",
    "event": "schedule",
    "title": "Voice every part missing a voice"
@@ -613,10 +635,10 @@
   {
    "target": null,
    "name": "Voice every part missing a voice",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-29T01:37:11Z",
-   "updated": "2026-11-29T01:37:15Z",
+   "updated": "2026-11-29T02:29:52Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46212010371",
    "event": "push",
    "title": "Voice every part missing a voice"
@@ -752,28 +774,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46113563629",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Post next part",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-28T05:45:50Z",
-   "updated": "2026-11-28T05:46:42Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46113561358",
-   "event": "workflow_dispatch",
-   "title": "Post next part"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-28T05:45:50Z",
-   "updated": "2026-11-28T05:45:53Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46113561352",
-   "event": "push",
-   "title": "Bulkway part 4: outside shots redrawn flat in the series style (dock,…"
   }
  ],
  "render": {
