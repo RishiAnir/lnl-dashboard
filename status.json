@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:22:24+00:00",
+ "updated": "2026-11-30T10:11:35+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -654,7 +654,47 @@
     {
      "series": "spincycle",
      "part": 1,
-     "written": false,
+     "title": "First Load",
+     "summary": "Doris trains you on three rules and marks Unit 13 out of order. She leaves at 12:55. Alone, you watch the lost-and-found bin. At 12:58 Unit 13 starts a Heavy Duty cycle with no payment. Doris texts: \"Don't open it.\" The machine chimes, the door opens, and steam pours out shaped like a woman. Inside lies Doris's folded uniform. A receipt prints naming you as attendant for a 2 AM cycle. Your hoodie appears in the lost-and-found tagged with your name and tonight's date. The left bank of lights dies, leaving only Unit 13 and emergency signs glowing.",
+     "end_card": {
+      "title": "PART 2",
+      "hook": "Can you stop the cycle before two in the morning?"
+     },
+     "script": [
+      "The night shift begins with a low hum you feel deep in your teeth.",
+      "Doris clips a clipboard to her wrist, keys retracting at her hip with a snap.",
+      "\"Rule one: never open a machine mid-cycle,\" she says.",
+      "\"Rule two: never let a cycle finish empty,\" she adds.",
+      "\"Rule three: never sort the lost and found after midnight,\" she warns.",
+      "She points to Unit thirteen, an OUT OF ORDER sign peeling off.",
+      "If it runs, you don't tend it. You call me.",
+      "She leaves at twelve fifty-five, the door chimes behind her.",
+      "You stand alone in the fluorescent glare, textbook open, pages unread.",
+      "The lost-and-found bin overflows behind the counter.",
+      "Doris warned nothing leaves that bin after midnight.",
+      "You nod, ears ringing from the dryer hum.",
+      "At twelve fifty-eight the triple-loader clunks alive with a heavy shudder.",
+      "Heavy Duty cycle reads one eighty minutes on the panel.",
+      "No card swipe, no coins, no log entry appears.",
+      "Your phone buzzes sharp in your pocket. Doris texts: \"Don't open it.\"",
+      "You stare at the glowing screen, heart pounding hard against your ribs.",
+      "The machine chimes. The door unlocks with a hiss.",
+      "Steam rolls out thick and white, shaped like a woman stepping forward.",
+      "Inside lies a folded blouse, slacks, orthopedic sneakers.",
+      "A name tag reads DORIS, pinned to the blouse.",
+      "The door swings wide. Steam engulfs the floor.",
+      "You back away fast, breath visible in the cold air.",
+      "The receipt printer spits a fresh strip.",
+      "It reads Unit thirteen cycle initiated attendant you at two in the morning.",
+      "Your hoodie sits folded neat in a basket on the folding table.",
+      "A tag on it bears your name and tonight's date.",
+      "Fluorescent lights flicker once, then the left bank dies completely.",
+      "Only the right bank and Unit thirteen glow.",
+      "Emergency exit signs pulse cherry red.",
+      "The receipt names you. Your hoodie tag reads tonight in red ink.",
+      "Two in the morning is coming. The cycle waits for no one."
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     },
@@ -710,8 +750,56 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-30T10:10:22Z",
+   "updated": "2026-11-30T10:10:30Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46397466419",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": {
+    "series": "strand",
+    "part": 1,
+    "story": "Final Cut at the Strand"
+   },
+   "name": "Write strand part 1",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-30T10:10:19Z",
+   "updated": "2026-11-30T10:10:24Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46397456738",
+   "event": "workflow_dispatch",
+   "title": "Write strand part 1"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "started": "2026-11-30T10:09:14Z",
+   "updated": "2026-11-30T10:10:27Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46397280231",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-11-30T10:09:07Z",
+   "updated": "2026-11-30T10:09:12Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46397261735",
+   "event": "workflow_dispatch",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-30T09:20:59Z",
-   "updated": "2026-11-30T09:21:03Z",
+   "updated": "2026-11-30T09:22:30Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46389668050",
    "event": "workflow_run",
    "title": "dashboard"
@@ -719,10 +807,10 @@
   {
    "target": null,
    "name": "Write next script",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "failure",
    "started": "2026-11-30T09:20:56Z",
-   "updated": "2026-11-30T09:21:01Z",
+   "updated": "2026-11-30T10:09:10Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46389658348",
    "event": "workflow_dispatch",
    "title": "Write next script"
@@ -935,50 +1023,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322109943",
    "event": "push",
    "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "cancelled",
-   "started": "2026-11-29T23:13:15Z",
-   "updated": "2026-11-29T23:13:24Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322109844",
-   "event": "push",
-   "title": "Overdue part 3 (final): Return"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T22:26:52Z",
-   "updated": "2026-11-29T22:27:52Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46317827638",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T21:56:37Z",
-   "updated": "2026-11-29T21:57:24Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314942335",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Write next script",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T21:56:31Z",
-   "updated": "2026-11-29T22:26:49Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46314933809",
-   "event": "schedule",
-   "title": "Write next script"
   }
  ],
  "render": {
