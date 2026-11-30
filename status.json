@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:11:35+00:00",
+ "updated": "2026-11-30T10:25:43+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -722,7 +722,49 @@
     {
      "series": "strand",
      "part": 1,
-     "written": false,
+     "title": "First Feature",
+     "summary": "Projectionist threads an unlabeled house reel. The film shows the lobby with you at the concession, then the auditorium with a silhouette in Row J. The cue dot blinks like an eye, the projector jams, and a melted frame reveals your own face. House lights stay dead, front doors are chained, a lighter clicks, and a voice from Row J whispers you missed the changeover. Eli appears through the port glass, reveals he was the 1987 projectionist, and warns the third act starts when you turn around.",
+     "end_card": {
+      "title": "PART 2",
+      "hook": "Will you turn around?"
+     },
+     "script": [
+      "The projector hums steady. Night shift begins.",
+      "You check the platter. The feature rolls on.",
+      "Marlene appears at the booth door. Her keys jingle.",
+      "She says, \"House reel on platter two.\"",
+      "She adds, \"Thread it after the feature.\"",
+      "She warns, \"Don't watch the screen. Watch the gate.\"",
+      "She taps the doorframe twice. Vanishes down the hall.",
+      "You load the unlabeled can. White tape reads HOUSE.",
+      "Film spools. The lobby appears. You stand at the concession counter.",
+      "You pour a Coke. You never poured it in real life.",
+      "The image cuts. The auditorium. Row J center. A silhouette sits.",
+      "The monitor shows an empty seat. Then the cue dot blooms.",
+      "The cue dot blinks. Once. Like a human eye.",
+      "The projector shudders. Film screams. You slam the dowser shut.",
+      "You pry the gate. A melted frame sticks. Your face stares back.",
+      "House lights stay dead. Credits roll over black.",
+      "You run to the front doors. Chains bite. A new padlock gleams.",
+      "A lighter clicks in the dark. Flame steady in draftless air.",
+      "A voice from Row J whispers, \"You missed the changeover.\"",
+      "Your pulse hammers. The booth grows cold. The screen glows with the next frame.",
+      "The port glass reflects the booth. From behind you.",
+      "Your phone buzzes. Text reads: \"Unknown: You're next.\"",
+      "The analog clock reads eleven fifty‑nine. Red second hand sweeps.",
+      "You grip the headlamp. Beam cuts dust. Reel keeps turning.",
+      "Film continues. Hallway scene. Exit sign flickers.",
+      "Footsteps on stairs. Heavy. Approaching the booth.",
+      "Port glass slides. A figure steps through into the booth.",
+      "Left glove stitched to sleeve. He sits on the spare stool.",
+      "He says, \"Name's Eli. Ran this booth in eighty‑seven.\"",
+      "He shows the splice log. Your reel is on platter two right now.",
+      "Marlene's voice crackles over the intercom. \"Management requires a double feature, honey.\"",
+      "Port glass widens. Screen shows the booth from behind you.",
+      "Eli whispers, \"Don't turn around. The third act starts when you do.\"",
+      "You freeze. Projector whirs. Xenon bulb flares. The story refuses to end."
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     },
@@ -750,8 +792,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-11-30T10:24:43Z",
+   "updated": "2026-11-30T10:24:47Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46399731900",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "pending",
+   "conclusion": null,
+   "started": "2026-11-30T10:24:37Z",
+   "updated": "2026-11-30T10:24:39Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46399715674",
+   "event": "workflow_dispatch",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-30T10:10:22Z",
-   "updated": "2026-11-30T10:10:30Z",
+   "updated": "2026-11-30T10:11:42Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46397466419",
    "event": "workflow_run",
    "title": "dashboard"
@@ -763,10 +827,10 @@
     "story": "Final Cut at the Strand"
    },
    "name": "Write strand part 1",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-11-30T10:10:19Z",
-   "updated": "2026-11-30T10:10:24Z",
+   "updated": "2026-11-30T10:24:40Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46397456738",
    "event": "workflow_dispatch",
    "title": "Write strand part 1"
@@ -1001,28 +1065,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46324615460",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T23:13:20Z",
-   "updated": "2026-11-29T23:14:27Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322118614",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Voice every part missing a voice",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-29T23:13:15Z",
-   "updated": "2026-11-29T23:40:45Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46322109943",
-   "event": "push",
-   "title": "Voice every part missing a voice"
   }
  ],
  "render": {
