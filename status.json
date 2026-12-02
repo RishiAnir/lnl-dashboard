@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:47:24+00:00",
+ "updated": "2026-12-02T11:49:38+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -951,8 +951,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-02T11:47:45Z",
+   "updated": "2026-12-02T11:47:50Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46874718824",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-02T11:44:45Z",
-   "updated": "2026-12-02T11:44:49Z",
+   "updated": "2026-12-02T11:47:31Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46874220381",
    "event": "workflow_run",
    "title": "dashboard"
@@ -960,10 +971,10 @@
   {
    "target": null,
    "name": "Post next part",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-02T11:44:41Z",
-   "updated": "2026-12-02T11:44:47Z",
+   "updated": "2026-12-02T11:47:40Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46874209549",
    "event": "schedule",
    "title": "Post next part"
@@ -1213,17 +1224,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46500301792",
    "event": "workflow_dispatch",
    "title": "Voice spincycle part 1"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-30T19:26:18Z",
-   "updated": "2026-11-30T19:52:57Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46495198574",
-   "event": "workflow_dispatch",
-   "title": "render"
   }
  ],
  "render": {
