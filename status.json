@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:49:38+00:00",
+ "updated": "2026-12-02T12:45:31+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -951,8 +951,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-02T12:43:31Z",
+   "updated": "2026-12-02T12:43:35Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46883979706",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Write next script",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-02T12:43:26Z",
+   "updated": "2026-12-02T12:43:32Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46883967639",
+   "event": "schedule",
+   "title": "Write next script"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-02T11:47:45Z",
-   "updated": "2026-12-02T11:47:50Z",
+   "updated": "2026-12-02T11:49:45Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46874718824",
    "event": "workflow_run",
    "title": "dashboard"
@@ -1198,32 +1220,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46502989949",
    "event": "workflow_run",
    "title": "render"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-30T19:54:24Z",
-   "updated": "2026-11-30T19:55:53Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46500314310",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": {
-    "series": "spincycle",
-    "part": 1,
-    "story": "Spin Cycle"
-   },
-   "name": "Voice spincycle part 1",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-11-30T19:54:20Z",
-   "updated": "2026-11-30T20:09:09Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/46500301792",
-   "event": "workflow_dispatch",
-   "title": "Voice spincycle part 1"
   }
  ],
  "render": {
