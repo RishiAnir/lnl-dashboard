@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:41:46+00:00",
+ "updated": "2026-12-05T21:16:39+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -951,8 +951,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-05T21:15:02Z",
+   "updated": "2026-12-05T21:15:06Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47570081618",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Post next part",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-05T21:15:00Z",
+   "updated": "2026-12-05T21:15:04Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47570077953",
+   "event": "schedule",
+   "title": "Post next part"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-05T20:39:42Z",
-   "updated": "2026-12-05T20:39:47Z",
+   "updated": "2026-12-05T20:41:53Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47566701909",
    "event": "schedule",
    "title": "dashboard"
@@ -1196,28 +1218,6 @@
    "started": "2026-12-03T20:59:16Z",
    "updated": "2026-12-03T21:02:16Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47201770387",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Voice every part missing a voice",
-   "status": "completed",
-   "conclusion": "failure",
-   "started": "2026-12-03T20:59:12Z",
-   "updated": "2026-12-03T22:03:11Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47201760396",
-   "event": "schedule",
-   "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-03T16:58:44Z",
-   "updated": "2026-12-03T17:00:46Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47157010130",
    "event": "workflow_run",
    "title": "dashboard"
   }
