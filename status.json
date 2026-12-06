@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:07:30+00:00",
+ "updated": "2026-12-06T22:58:13+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -654,7 +654,63 @@
     {
      "series": "kappa",
      "part": 1,
-     "written": false,
+     "title": "Kappa",
+     "summary": "You return to your grandmother's farmhouse for Obon. She gives you a cucumber to carve and throw upstream. A kappa accepts the offering and later returns it. When your cousin Kenji is taken by kappa, you and your grandmother use the ancient rules — bowing, iron, and a cucumber trade — to save him. The kappa returns your cucumber at dawn, but a new cucumber carved with TOKYO appears, implying a lifelong debt.",
+     "end_card": {
+      "title": "THE END",
+      "hook": "Which legend should we tell next?"
+     },
+     "script": [
+      "Let's go back.",
+      "Kappa. The river child of rural Japan.",
+      "It has a water bowl on its head.",
+      "If the water spills it dies on land.",
+      "It wants your shirikodama and cucumbers.",
+      "Bow deep and it must bow back.",
+      "Iron and fire keep it away.",
+      "Northern Yamanashi. Grandmother's farmhouse. Obon night.",
+      "Grandmother says \"Carve your name. Throw it upstream at dusk.\"",
+      "\"Bow three seconds. Never forget the bow.\"",
+      "You bow. The cucumber floats upstream.",
+      "A second cucumber drifts down carved KAPPA.",
+      "Grandmother says \"Debt paid. Never turn your back at twilight.\"",
+      "Ten at night. You wash dishes. Kenji showers.",
+      "The shoji fogs. Wet handprints climb the paper.",
+      "You freeze. Iron sickle hangs on the strip.",
+      "A green beaked face presses the screen.",
+      "It bows deep. Water spills from its bowl.",
+      "You bow back. The paper tears.",
+      "The kappa stands dripping on the tatami.",
+      "It offers a pearl. \"Trade. Cucumber for treasure.\"",
+      "It vanishes resealing the screen with a lick.",
+      "Twelve thirty. Kenji laughs wet and high.",
+      "You slide the fusuma. Futon empty.",
+      "Wet webbed footprints lead to the canal.",
+      "Phone shows Kenji moving upstream in the water.",
+      "You grab the sickle. Grandmother appears with lantern.",
+      "Grandmother says \"He forgot his cucumber. He did not bow.\"",
+      "One forty five. You run the canal bank.",
+      "Kenji floats face up under the stone bridge.",
+      "Six kappa surface. The leader holds his ankle.",
+      "The leader bows. You bow. Grandmother bows.",
+      "All six bow. Water spills from their bowls.",
+      "Kenji drops. You dive. You pull him ashore.",
+      "CPR. He coughs. He breathes.",
+      "The kappa are gone. Only ripples remain.",
+      "Two seventeen. You watch Kenji sleep alive.",
+      "The shoji bulges. Wet handprint. Sucking sound.",
+      "A voice whispers \"Sumimasen cucumber.\"",
+      "The screen tears. A webbed hand reaches through.",
+      "It holds your cucumber peeled perfect with your name.",
+      "It places it on your futon. It bows.",
+      "You bow back. It licks its thumb. Gone.",
+      "Morning. Kenji googles kappa cucumber trade.",
+      "\"Kappa always return a debt. They remember who bowed.\"",
+      "A cucumber floats by carved TOKYO in your handwriting.",
+      "You did not carve that. The canal watches.",
+      "Comment the legend you want next."
+     ],
+     "written": true,
      "rendered": false,
      "voiced": false
     }
@@ -682,8 +738,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-06T22:56:27Z",
+   "updated": "2026-12-06T22:56:31Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47713125720",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-06T22:56:20Z",
+   "updated": "2026-12-06T22:56:25Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47713114251",
+   "event": "workflow_dispatch",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-06T22:05:45Z",
-   "updated": "2026-12-06T22:05:48Z",
+   "updated": "2026-12-06T22:07:38Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47707937444",
    "event": "workflow_run",
    "title": "dashboard"
@@ -691,10 +769,10 @@
   {
    "target": null,
    "name": "Write next script",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "failure",
    "started": "2026-12-06T22:05:38Z",
-   "updated": "2026-12-06T22:05:42Z",
+   "updated": "2026-12-06T22:56:23Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47707926030",
    "event": "schedule",
    "title": "Write next script"
@@ -929,28 +1007,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47574709258",
    "event": "workflow_dispatch",
    "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-05T22:01:45Z",
-   "updated": "2026-12-05T22:03:47Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47574508186",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Write next script",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-05T22:01:40Z",
-   "updated": "2026-12-05T22:03:52Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47574500598",
-   "event": "schedule",
-   "title": "Write next script"
   }
  ],
  "render": {
