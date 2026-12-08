@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:10:31+00:00",
+ "updated": "2026-12-08T18:44:14+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -753,11 +753,22 @@
  "runs": [
   {
    "target": null,
-   "name": "render",
+   "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-08T18:42:19Z",
+   "updated": "2026-12-08T18:42:23Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48133386859",
+   "event": "schedule",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "render",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-08T07:09:02Z",
-   "updated": "2026-12-08T07:09:06Z",
+   "updated": "2026-12-08T07:10:44Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48008143857",
    "event": "workflow_run",
    "title": "render"
@@ -765,10 +776,10 @@
   {
    "target": null,
    "name": "dashboard",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-08T07:09:02Z",
-   "updated": "2026-12-08T07:09:06Z",
+   "updated": "2026-12-08T07:10:39Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48008143792",
    "event": "workflow_run",
    "title": "dashboard"
@@ -1018,21 +1029,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47863161118",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": {
-    "series": "kappa",
-    "part": 1,
-    "story": "Kappa"
-   },
-   "name": "Voice kappa part 1",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T16:10:40Z",
-   "updated": "2026-12-07T16:18:59Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47863147158",
-   "event": "workflow_dispatch",
-   "title": "Voice kappa part 1"
   }
  ],
  "render": {
