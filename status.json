@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:57:58+00:00",
+ "updated": "2026-12-08T03:52:14+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -742,8 +742,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-08T03:50:09Z",
+   "updated": "2026-12-08T03:50:13Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47981891945",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Write next script",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-08T03:50:05Z",
+   "updated": "2026-12-08T03:50:10Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47981881533",
+   "event": "schedule",
+   "title": "Write next script"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-08T02:56:27Z",
-   "updated": "2026-12-08T02:56:35Z",
+   "updated": "2026-12-08T02:58:04Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47974836538",
    "event": "workflow_run",
    "title": "dashboard"
@@ -1005,28 +1027,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47859020015",
    "event": "workflow_dispatch",
    "title": "Voice kappa part 1"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T15:44:44Z",
-   "updated": "2026-12-07T15:49:38Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47857805494",
-   "event": "workflow_dispatch",
-   "title": "render"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T15:38:31Z",
-   "updated": "2026-12-07T15:40:46Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47856553366",
-   "event": "workflow_run",
-   "title": "render"
   }
  ],
  "render": {
