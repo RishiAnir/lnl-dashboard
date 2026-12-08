@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:09:45+00:00",
+ "updated": "2026-12-08T07:08:44+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -756,8 +756,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-08T07:06:21Z",
+   "updated": "2026-12-08T07:06:25Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48007762523",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-08T07:06:17Z",
+   "updated": "2026-12-08T07:06:21Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48007751328",
+   "event": "schedule",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-08T05:07:31Z",
-   "updated": "2026-12-08T05:07:35Z",
+   "updated": "2026-12-08T05:09:51Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47991776553",
    "event": "schedule",
    "title": "dashboard"
@@ -1009,28 +1031,6 @@
    "started": "2026-12-07T15:59:17Z",
    "updated": "2026-12-07T16:01:52Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47860761304",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T15:59:17Z",
-   "updated": "2026-12-07T16:02:09Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47860761124",
-   "event": "workflow_run",
-   "title": "render"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T15:50:55Z",
-   "updated": "2026-12-07T15:53:21Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47859075590",
    "event": "workflow_run",
    "title": "dashboard"
   }
