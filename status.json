@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:40:11+00:00",
+ "updated": "2026-12-09T04:53:20+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -756,8 +756,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-09T04:51:54Z",
+   "updated": "2026-12-09T04:51:58Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48231661916",
+   "event": "schedule",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-09T01:38:42Z",
-   "updated": "2026-12-09T01:38:46Z",
+   "updated": "2026-12-09T01:40:17Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48206570980",
    "event": "workflow_run",
    "title": "dashboard"
@@ -765,10 +776,10 @@
   {
    "target": null,
    "name": "Voice every part missing a voice",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-09T01:38:35Z",
-   "updated": "2026-12-09T01:38:40Z",
+   "updated": "2026-12-09T01:41:58Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48206554904",
    "event": "workflow_dispatch",
    "title": "Voice every part missing a voice"
@@ -1014,21 +1025,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47866894384",
    "event": "workflow_run",
    "title": "dashboard"
-  },
-  {
-   "target": {
-    "series": "nuckelavee",
-    "part": 1,
-    "story": "The Nuckelavee"
-   },
-   "name": "Write nuckelavee part 1",
-   "status": "completed",
-   "conclusion": "failure",
-   "started": "2026-12-07T16:28:30Z",
-   "updated": "2026-12-07T16:42:47Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47866876902",
-   "event": "workflow_dispatch",
-   "title": "Write nuckelavee part 1"
   }
  ],
  "render": {
