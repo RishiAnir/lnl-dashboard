@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:53:20+00:00",
+ "updated": "2026-12-09T05:43:48+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -756,8 +756,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-09T05:41:56Z",
+   "updated": "2026-12-09T05:42:01Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48237984975",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-09T05:41:53Z",
+   "updated": "2026-12-09T05:41:57Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48237977491",
+   "event": "schedule",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-09T04:51:54Z",
-   "updated": "2026-12-09T04:51:58Z",
+   "updated": "2026-12-09T04:53:27Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48231661916",
    "event": "schedule",
    "title": "dashboard"
@@ -1001,28 +1023,6 @@
    "started": "2026-12-07T16:42:50Z",
    "updated": "2026-12-07T16:44:50Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47869830470",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Voice every part missing a voice",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T16:42:43Z",
-   "updated": "2026-12-07T16:45:36Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47869809023",
-   "event": "workflow_dispatch",
-   "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T16:28:34Z",
-   "updated": "2026-12-07T16:30:44Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47866894384",
    "event": "workflow_run",
    "title": "dashboard"
   }
