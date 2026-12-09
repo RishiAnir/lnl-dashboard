@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:02:05+00:00",
+ "updated": "2026-12-09T01:40:11+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -756,8 +756,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-09T01:38:42Z",
+   "updated": "2026-12-09T01:38:46Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48206570980",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-09T01:38:35Z",
+   "updated": "2026-12-09T01:38:40Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48206554904",
+   "event": "workflow_dispatch",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-09T01:00:13Z",
-   "updated": "2026-12-09T01:00:17Z",
+   "updated": "2026-12-09T01:02:11Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48201015969",
    "event": "workflow_run",
    "title": "dashboard"
@@ -765,10 +787,10 @@
   {
    "target": null,
    "name": "Write next script",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "failure",
    "started": "2026-12-09T01:00:06Z",
-   "updated": "2026-12-09T01:00:11Z",
+   "updated": "2026-12-09T01:38:38Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48200996457",
    "event": "schedule",
    "title": "Write next script"
@@ -1007,28 +1029,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47866876902",
    "event": "workflow_dispatch",
    "title": "Write nuckelavee part 1"
-  },
-  {
-   "target": null,
-   "name": "nvidia probe",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T16:21:21Z",
-   "updated": "2026-12-07T16:28:11Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47865394072",
-   "event": "workflow_dispatch",
-   "title": "nvidia probe"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-07T16:21:09Z",
-   "updated": "2026-12-07T16:31:42Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/47865352339",
-   "event": "workflow_dispatch",
-   "title": "render"
   }
  ],
  "render": {
