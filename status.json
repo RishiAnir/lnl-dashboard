@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:22:39+00:00",
+ "updated": "2026-12-11T07:43:46+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -756,8 +756,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-11T07:42:15Z",
+   "updated": "2026-12-11T07:42:19Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48738508930",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Voice every part missing a voice",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-11T07:42:09Z",
+   "updated": "2026-12-11T07:42:14Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48738496535",
+   "event": "workflow_dispatch",
+   "title": "Voice every part missing a voice"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-11T07:20:46Z",
-   "updated": "2026-12-11T07:20:50Z",
+   "updated": "2026-12-11T07:22:45Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48735555638",
    "event": "workflow_run",
    "title": "dashboard"
@@ -765,10 +787,10 @@
   {
    "target": null,
    "name": "Write next script",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "failure",
    "started": "2026-12-11T07:20:44Z",
-   "updated": "2026-12-11T07:20:49Z",
+   "updated": "2026-12-11T07:42:13Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48735552059",
    "event": "schedule",
    "title": "Write next script"
@@ -1003,28 +1025,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48318986876",
    "event": "workflow_dispatch",
    "title": "background samples"
-  },
-  {
-   "target": null,
-   "name": "kokoro samples",
-   "status": "completed",
-   "conclusion": "failure",
-   "started": "2026-12-09T13:46:35Z",
-   "updated": "2026-12-09T13:52:37Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48316067918",
-   "event": "workflow_dispatch",
-   "title": "kokoro samples"
-  },
-  {
-   "target": null,
-   "name": "render",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-09T05:45:39Z",
-   "updated": "2026-12-09T05:47:15Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48238465595",
-   "event": "workflow_run",
-   "title": "render"
   }
  ],
  "render": {
