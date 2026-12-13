@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:13:41+00:00",
+ "updated": "2026-12-13T05:46:45+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -756,8 +756,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-13T05:44:01Z",
+   "updated": "2026-12-13T05:44:04Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49073083084",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Write next script",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-13T05:43:59Z",
+   "updated": "2026-12-13T05:44:03Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49073081126",
+   "event": "schedule",
+   "title": "Write next script"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-13T05:12:05Z",
-   "updated": "2026-12-13T05:12:13Z",
+   "updated": "2026-12-13T05:13:48Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49070418749",
    "event": "workflow_run",
    "title": "dashboard"
@@ -1001,28 +1023,6 @@
    "started": "2026-12-11T07:20:46Z",
    "updated": "2026-12-11T07:22:45Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48735555638",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Write next script",
-   "status": "completed",
-   "conclusion": "failure",
-   "started": "2026-12-11T07:20:44Z",
-   "updated": "2026-12-11T07:42:13Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48735552059",
-   "event": "schedule",
-   "title": "Write next script"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-11T06:34:10Z",
-   "updated": "2026-12-11T06:35:50Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/48729336818",
    "event": "workflow_run",
    "title": "dashboard"
   }
