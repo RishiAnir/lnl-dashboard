@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:23:28+00:00",
+ "updated": "2026-12-17T19:25:59+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -756,8 +756,30 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-17T19:24:19Z",
+   "updated": "2026-12-17T19:24:27Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50137654925",
+   "event": "workflow_run",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "Write next script",
+   "status": "in_progress",
+   "conclusion": null,
+   "started": "2026-12-17T19:24:16Z",
+   "updated": "2026-12-17T19:24:21Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50137647956",
+   "event": "schedule",
+   "title": "Write next script"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-17T18:21:34Z",
-   "updated": "2026-12-17T18:21:47Z",
+   "updated": "2026-12-17T18:23:34Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50125006480",
    "event": "workflow_run",
    "title": "dashboard"
@@ -1001,28 +1023,6 @@
    "started": "2026-12-16T07:40:06Z",
    "updated": "2026-12-16T07:41:43Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49745825523",
-   "event": "workflow_run",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "Voice every part missing a voice",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-16T07:40:02Z",
-   "updated": "2026-12-16T07:43:27Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49745812544",
-   "event": "workflow_dispatch",
-   "title": "Voice every part missing a voice"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-16T07:12:35Z",
-   "updated": "2026-12-16T07:14:13Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49741622430",
    "event": "workflow_run",
    "title": "dashboard"
   }
