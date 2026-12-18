@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:34:20+00:00",
+ "updated": "2026-12-18T08:28:12+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -862,8 +862,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-18T08:25:22Z",
+   "updated": "2026-12-18T08:25:42Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50256630647",
+   "event": "schedule",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-18T01:32:44Z",
-   "updated": "2026-12-18T01:32:52Z",
+   "updated": "2026-12-18T01:34:26Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50202012292",
    "event": "schedule",
    "title": "dashboard"
@@ -1120,17 +1131,6 @@
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49920201425",
    "event": "schedule",
    "title": "Write next script"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-16T21:41:23Z",
-   "updated": "2026-12-16T21:43:42Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/49911844034",
-   "event": "workflow_run",
-   "title": "dashboard"
   }
  ],
  "render": {
