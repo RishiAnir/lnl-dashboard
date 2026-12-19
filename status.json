@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:57:25+00:00",
+ "updated": "2026-12-19T19:53:57+00:00",
  "stories": [
   {
    "slug": "bulkway",
@@ -862,8 +862,19 @@
    "name": "dashboard",
    "status": "in_progress",
    "conclusion": null,
+   "started": "2026-12-19T19:52:25Z",
+   "updated": "2026-12-19T19:52:33Z",
+   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50532284971",
+   "event": "schedule",
+   "title": "dashboard"
+  },
+  {
+   "target": null,
+   "name": "dashboard",
+   "status": "completed",
+   "conclusion": "success",
    "started": "2026-12-19T18:55:48Z",
-   "updated": "2026-12-19T18:55:55Z",
+   "updated": "2026-12-19T18:57:31Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50526525424",
    "event": "workflow_run",
    "title": "dashboard"
@@ -871,10 +882,10 @@
   {
    "target": null,
    "name": "Voice every part missing a voice",
-   "status": "in_progress",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "failure",
    "started": "2026-12-19T18:55:44Z",
-   "updated": "2026-12-19T18:55:54Z",
+   "updated": "2026-12-19T18:58:32Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50526517779",
    "event": "workflow_dispatch",
    "title": "Voice every part missing a voice"
@@ -1118,17 +1129,6 @@
    "started": "2026-12-18T08:25:22Z",
    "updated": "2026-12-18T08:28:19Z",
    "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50256630647",
-   "event": "schedule",
-   "title": "dashboard"
-  },
-  {
-   "target": null,
-   "name": "dashboard",
-   "status": "completed",
-   "conclusion": "success",
-   "started": "2026-12-18T01:32:44Z",
-   "updated": "2026-12-18T01:34:26Z",
-   "url": "https://github.com/RishiAnir/lnl-stories/actions/runs/50202012292",
    "event": "schedule",
    "title": "dashboard"
   }
